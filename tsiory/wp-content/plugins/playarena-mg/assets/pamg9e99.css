@@ -1,0 +1,203 @@
+/* PLAYARENA MG — styles publics */
+
+.pamg-wrap {
+	--pamg-red: #e4002b;
+	--pamg-red-dark: #b8001f;
+	--pamg-gold: #f5a623;
+	--pamg-ink: #121826;
+	--pamg-muted: #667085;
+	--pamg-line: #e6e8ee;
+	--pamg-bg: #f7f8fb;
+	--pamg-ok: #0f9d58;
+	--pamg-err: #d92d20;
+	max-width: 1080px;
+	margin: 0 auto;
+	padding: 8px 0 24px;
+	color: var(--pamg-ink);
+	font-size: 15px;
+	line-height: 1.55;
+}
+
+.pamg-wrap *,
+.pamg-wrap *::before,
+.pamg-wrap *::after { box-sizing: border-box; }
+
+.pamg-brand { display: flex; align-items: center; gap: 10px; margin-bottom: 18px; flex-wrap: wrap; }
+.pamg-mark {
+	width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center;
+	background: linear-gradient(135deg, var(--pamg-gold), var(--pamg-red)); color: #fff;
+	font-weight: 900; font-size: 20px;
+}
+.pamg-name { font-weight: 900; letter-spacing: .6px; font-size: 19px; }
+.pamg-name span { color: var(--pamg-red); }
+.pamg-tag {
+	margin-left: auto; font-size: 11px; font-weight: 700; letter-spacing: .8px;
+	text-transform: uppercase; color: var(--pamg-muted); background: var(--pamg-bg);
+	border: 1px solid var(--pamg-line); border-radius: 999px; padding: 5px 12px;
+}
+
+.pamg-alert { border-radius: 12px; padding: 12px 16px; margin-bottom: 16px; font-weight: 600; font-size: 14px; border: 1px solid; }
+.pamg-alert.ok { background: #ecfdf3; border-color: #abefc6; color: #067647; }
+.pamg-alert.err { background: #fef3f2; border-color: #fecdca; color: #b42318; }
+
+.pamg-grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin-bottom: 16px; }
+.pamg-grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-bottom: 16px; }
+
+.pamg-card {
+	background: #fff; border: 1px solid var(--pamg-line); border-radius: 18px;
+	padding: 20px; box-shadow: 0 1px 2px rgba(16, 24, 40, .04);
+	margin-bottom: 16px;
+}
+.pamg-card h3 { margin: 0 0 6px; font-size: 17px; font-weight: 800; }
+.pamg-narrow { max-width: 460px; }
+/* Carte du code de confirmation : centrée sur la page. */
+.pamg-wrap .pamg-narrow { margin-left: auto; margin-right: auto; text-align: center; }
+.pamg-wrap .pamg-narrow label { text-align: center; }
+
+.pamg-wrap label { display: block; font-size: 12px; font-weight: 700; color: var(--pamg-muted); margin: 12px 0 5px; letter-spacing: .2px; }
+.pamg-wrap input[type="text"],
+.pamg-wrap input[type="tel"],
+.pamg-wrap input[type="number"],
+.pamg-wrap input[type="password"] {
+	width: 100%; border: 1px solid var(--pamg-line); border-radius: 11px; padding: 11px 13px;
+	font-size: 15px; background: #fff; color: var(--pamg-ink); font-family: inherit;
+}
+.pamg-wrap input:focus { outline: none; border-color: var(--pamg-red); box-shadow: 0 0 0 3px rgba(228, 0, 43, .12); }
+.pamg-wrap .pamg-code { text-align: center; letter-spacing: 10px; font-size: 26px; font-weight: 900; padding: 14px; }
+
+.pamg-check { display: flex; gap: 9px; align-items: flex-start; font-size: 13px; color: var(--pamg-ink); font-weight: 500; letter-spacing: 0; text-transform: none; margin-top: 14px; }
+.pamg-check input { width: auto; margin-top: 3px; }
+
+.pamg-btn {
+	display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+	width: 100%; border: 0; border-radius: 999px; padding: 12px 18px; margin-top: 14px;
+	font-size: 14.5px; font-weight: 800; cursor: pointer; text-decoration: none;
+	font-family: inherit; transition: filter .15s, background .15s;
+}
+.pamg-btn:hover { filter: brightness(.96); }
+.pamg-btn-gold { background: var(--pamg-gold); color: #111; }
+.pamg-btn-red { background: var(--pamg-red); color: #fff; }
+.pamg-btn-ghost { background: var(--pamg-bg); color: var(--pamg-ink); border: 1px solid var(--pamg-line); }
+.pamg-btn-sm { width: auto; padding: 8px 14px; font-size: 13px; margin-top: 8px; }
+.pamg-btn[disabled] { opacity: .55; cursor: not-allowed; }
+
+.pamg-muted { color: var(--pamg-muted); font-size: 13.5px; }
+.pamg-small { font-size: 12px; }
+.pamg-hint { font-size: 12.5px; color: var(--pamg-muted); margin: 10px 0 0; }
+.pamg-live { font-size: 11px; font-weight: 700; color: #2fbf71; letter-spacing: .5px; margin-left: 8px; vertical-align: middle; }
+.pamg-note { margin-top: 14px; background: var(--pamg-bg); border: 1px solid var(--pamg-line); border-radius: 12px; padding: 10px 14px; font-size: 13.5px; }
+
+.pamg-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 16px; }
+.pamg-who { display: flex; align-items: center; gap: 12px; }
+.pamg-avatar {
+	width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center;
+	background: linear-gradient(135deg, var(--pamg-red), #7a0018); color: #fff; font-weight: 900; font-size: 20px;
+	text-transform: uppercase;
+}
+.pamg-balance { background: linear-gradient(135deg, var(--pamg-red-dark), #6b0012); color: #fff; border-radius: 16px; padding: 14px 22px; min-width: 200px; }
+.pamg-balance span { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 1px; opacity: .8; }
+.pamg-balance b { font-size: 26px; font-weight: 900; font-variant-numeric: tabular-nums; }
+.pamg-balance-wide { margin-bottom: 16px; }
+.pamg-balance-inline { display: inline-block; background: var(--pamg-bg); border: 1px solid var(--pamg-line); border-radius: 999px; padding: 4px 14px; font-size: 13px; }
+
+.pamg-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-bottom: 16px; }
+.pamg-stat { background: #fff; border: 1px solid var(--pamg-line); border-radius: 14px; padding: 12px 16px; }
+.pamg-stat span { display: block; font-size: 11.5px; text-transform: uppercase; letter-spacing: .6px; color: var(--pamg-muted); font-weight: 700; }
+.pamg-stat b { font-size: 18px; font-variant-numeric: tabular-nums; }
+
+.pamg-up { color: var(--pamg-ok); }
+.pamg-down { color: var(--pamg-err); }
+
+.pamg-paybox { background: #fff8ec; border: 1px solid #ffe0b3; border-radius: 14px; padding: 14px 16px; margin: 10px 0 6px; }
+.pamg-paylabel { font-size: 11.5px; font-weight: 800; text-transform: uppercase; letter-spacing: .6px; color: #8a5a00; }
+.pamg-paynum { font-size: 24px; font-weight: 900; letter-spacing: 1.5px; color: var(--pamg-ink); margin: 4px 0 0; }
+.pamg-payname { font-weight: 700; font-size: 14px; }
+
+.pamg-tablewrap { overflow-x: auto; }
+.pamg-table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.pamg-table th, .pamg-table td { padding: 10px 8px; text-align: left; border-bottom: 1px solid var(--pamg-line); vertical-align: top; }
+.pamg-table th { font-size: 11px; text-transform: uppercase; letter-spacing: .5px; color: var(--pamg-muted); }
+.pamg-table td { font-variant-numeric: tabular-nums; }
+
+.pamg-badge { display: inline-block; font-size: 11.5px; font-weight: 700; padding: 4px 10px; border-radius: 999px; }
+.pamg-badge.ok { background: #ecfdf3; color: #067647; }
+.pamg-badge.wait { background: #fffaeb; color: #b54708; }
+.pamg-badge.info { background: #eff8ff; color: #175cd3; }
+.pamg-badge.bad { background: #fef3f2; color: #b42318; }
+
+.pamg-links { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 8px; }
+.pamg-links a { font-weight: 700; text-decoration: none; color: var(--pamg-red); }
+
+.pamg-game .pamg-gameico { font-size: 32px; color: var(--pamg-gold); line-height: 0; }
+.pamg-game .pamg-gameico svg { width: 42px; height: 42px; }
+.pamg-game .pamg-gameico img { width: 42px; height: 42px; object-fit: contain; border-radius: 10px; display: block; }
+.pamg-gamerow { display: flex; justify-content: space-between; gap: 10px; font-size: 13px; margin-top: 6px; color: var(--pamg-muted); }
+.pamg-rules { margin: 6px 0 0; padding-left: 18px; font-size: 14px; }
+.pamg-rules li { margin-bottom: 6px; }
+
+@media (max-width: 520px) {
+	.pamg-wrap { padding: 4px 0 16px; }
+	.pamg-tag { display: none; }
+	.pamg-balance { width: 100%; }
+	.pamg-balance b { font-size: 22px; }
+}
+
+/* Accès aux jeux (500 Ar une seule fois) */
+.pamg-access { border: 1px solid rgba(255, 201, 60, .45); }
+.pamg-access h3 { margin-top: 0; }
+.pamg-access .pamg-btn-block { width: 100%; }
+.pamg-access-on { border-left: 3px solid #35c46b; }
+.pamg-access-off { border-left: 3px solid #ffc93c; }
+.pamg-access-intro { border: 1px solid rgba(255, 201, 60, .35); }
+
+/* Dépôt / code : messages inline, bouton occupé, blocage */
+.pamg-field-error{color:#ff5a6e;font-size:13px;font-weight:600;margin:-4px 0 10px}
+.pamg-field-error[hidden]{display:none}
+.pamg-wrap input.pamg-invalid{border-color:#e4002b!important;box-shadow:0 0 0 2px rgba(228,0,43,.25)}
+.pamg-code-state{min-height:18px;font-size:13px;font-weight:600;margin:-2px 0 8px;color:#9aa4bf}
+.pamg-code-state.good{color:#3ddc97}
+.pamg-code-state.bad{color:#ff5a6e}
+.pamg-btn.is-busy,.pamg-btn[disabled]{opacity:.7;cursor:wait}
+.pamg-blocked{margin-bottom:12px}
+.pamg-btn-block{display:block;width:100%;text-align:center;box-sizing:border-box}
+
+/* ============ Fenêtre de confirmation moderne ============ */
+.pamg-modal {
+	--pamg-gold: #ffc93c; --pamg-line: rgba(255, 255, 255, .14); --pamg-bg: #1a2233; --pamg-ink: #e8ecf5;
+	position: fixed; inset: 0; z-index: 99999; display: grid; place-items: center; padding: 20px;
+	background: rgba(4, 7, 14, .72); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px);
+	font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+	animation: pamg-fade .18s ease-out;
+}
+.pamg-modal, .pamg-modal *, .pamg-modal *::before, .pamg-modal *::after { box-sizing: border-box; }
+.pamg-modal-card { width: 100%; max-width: 380px; margin: 0; background: #111827; color: #e8ecf5; border: 1px solid rgba(255, 255, 255, .1); border-radius: 20px; padding: 24px; box-shadow: 0 24px 60px rgba(0, 0, 0, .55); text-align: center; animation: pamg-pop .2s ease-out; }
+.pamg-modal-mark { width: 46px; height: 46px; margin: 0 auto 12px; border-radius: 50%; display: grid; place-items: center; font-size: 20px; font-weight: 800; line-height: 1; color: #14100a; background: linear-gradient(135deg, #ffc93c, #f5a623); box-shadow: 0 6px 18px rgba(255, 201, 60, .3); }
+.pamg-modal-title { margin: 0 0 8px; font-size: 18px; font-weight: 800; color: #e8ecf5; }
+.pamg-modal-text { margin: 0 0 20px; font-size: 14px; line-height: 1.55; color: #9aa3b7; }
+.pamg-modal-actions { display: flex; gap: 10px; }
+.pamg-modal-actions .pamg-btn { flex: 1 1 0; width: auto; min-width: 0; margin: 0; padding: 11px 14px; border-radius: 12px; font-size: 14px; font-weight: 800; cursor: pointer; }
+.pamg-modal-actions .pamg-btn-gold { background: #ffc93c; color: #14100a; border: 1px solid #ffc93c; }
+.pamg-modal-actions .pamg-btn-ghost { background: #1a2233; color: #e8ecf5; border: 1px solid rgba(255, 255, 255, .14); }
+.pamg-modal-actions .pamg-btn:focus-visible { outline: 2px solid #ffc93c; outline-offset: 2px; }
+@keyframes pamg-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes pamg-pop { from { opacity: 0; transform: translateY(8px) scale(.97); } to { opacity: 1; transform: none; } }
+.pamg-balance-eq { background: rgba(255,201,60,.08); border-color: rgba(255,201,60,.35); color: #e8ecf5; font-weight: 500; line-height: 1.6; }
+
+
+/* ============ Icône emoji d'un jeu ============ */
+.pamg-gameico .pamg-emoji { font-size: 36px; line-height: 40px; display: inline-block; }
+
+/* ============ Arrière-plan image / vidéo (Réglages) ============ */
+#pamg-bg { position: fixed; top: 0; right: 0; bottom: 0; left: 0; z-index: -1; pointer-events: none; overflow: hidden; background-position: center; background-size: cover; background-repeat: no-repeat; }
+#pamg-bg video { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; }
+#pamg-bg::after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; left: 0; background: rgba(0, 0, 0, var(--pamg-bg-dim, .45)); }
+body.pamg-has-bg #page, body.pamg-has-bg #content, body.pamg-has-bg #primary, body.pamg-has-bg #main,
+body.pamg-has-bg .site, body.pamg-has-bg .site-content, body.pamg-has-bg .content-area { background: transparent !important; }
+@media (prefers-reduced-motion: reduce) { #pamg-bg video { display: none; } }
+
+/* ============ Pages de jeu : un seul titre (celui du jeu) ============ */
+body.pamg-game-page .entry-title,
+body.pamg-game-page .page-title,
+body.pamg-game-page .wp-block-post-title,
+body.pamg-game-page header.entry-header,
+body.pamg-game-page .page-header { display: none !important; }
